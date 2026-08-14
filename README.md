@@ -1,5 +1,5 @@
 # RP2040Devboard
-
+## Built for Horizons Polaris Hack Club
 ## Description
 A custom devboard built around the raspberry pi 2040 MCU. This project was due to me just wanting to have a try at building a dev board, I didn't realize how goddamn tedious/difficult it is... :D
 ## Features
